@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "kick": {
-    "followers": 54060
+    "followers": 54375
   },
   "twitch": {
-    "followers": 148684
+    "followers": 148677
   },
   "youtube": [
     {
       "handle": "AmirEyZed",
-      "subscribers": 71200,
-      "views": 12906766,
-      "videos": 373
+      "subscribers": 72100,
+      "views": 12985086,
+      "videos": 374
     },
     {
       "handle": "EyZedMoments",
-      "subscribers": 56800,
-      "views": 21672838,
+      "subscribers": 57000,
+      "views": 21702492,
       "videos": 564
     },
     {
       "handle": "EyZedGaming",
-      "subscribers": 12100,
-      "views": 1671566,
+      "subscribers": 12200,
+      "views": 1676318,
       "videos": 222
     }
   ]
