@@ -1,0 +1,12 @@
+# Sources: @amireyzed #83179 and #83193, forwarded from @hamikm #7882 and #7888.
+year: 2026
+order: 14
+title:
+  fa: "لایو با صفر بیننده"
+  en: "Streaming to zero viewers"
+summary:
+  fa: "با حامی کی‌ام چند ساعت با یه اکانت ناشناس لایو رفتیم و هیچ‌کس استریممون رو ندید. ۲۱ دسامبر حامی ویدیوش رو توی یوتیوب منتشر کرد."
+  en: "Hami KM and I streamed for hours under a name nobody knew. We had zero viewers. On December 21, Hami posted the video on YouTube."
+links:
+  - label: { fa: "ویدیو توی کانال حامی", en: "Watch on Hami’s channel" }
+    url: "https://youtu.be/RgzVNRZcqxs"

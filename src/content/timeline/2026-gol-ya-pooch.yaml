@@ -1,0 +1,20 @@
+# Sources: @amireyzed #81865, #82253, #82409, #82556 (practice), #83070, #83138 (teams).
+# Ali Zodiac posted episode two on Dec 16 (@alizodiac #7822). Both thumbnails from EyZedMoments.
+year: 2026
+order: 12
+title:
+  fa: "برگشت به «گل یا پوچ»"
+  en: "Back at the Gol ya Pooch table"
+summary:
+  fa: "دو سال بعد از قهرمانیمون، برای فصل جدید «گل یا پوچ با یوتوبرها»ی علی زودیاک دوباره دور میز جمع شدیم. این بار تمرین‌ها رو هم روی کیک استریم کردم. توی یکی از تمرین‌های نوامبر، بنیامین و امیرفانتوم مهمونم بودن. ۱۶ دسامبر هم قسمت بازی تیم ایزد و تیم نیلو منتشر شد."
+  en: "Two years after we won Ali Zodiac’s Gol ya Pooch with YouTubers, we were back at the table for a new season. This time I streamed our practice sessions on Kick. TheBeniamin and AmirPhantom joined me in November, and our match against Team Nilu aired on December 16."
+links:
+  - label: { fa: "تمرین با بنیامین و امیرفانتوم", en: "Practice with TheBeniamin and AmirPhantom" }
+    url: "https://youtu.be/hpraQF8G-nM"
+  - label: { fa: "تیم ایزد و تیم نیلو", en: "Team EyZed vs. Team Nilu" }
+    url: "https://youtu.be/OD3lBl3tr_Q"
+images:
+  - src: ./2026-gol-ya-pooch.jpg
+    alt: { fa: "دور میز تمرین گل یا پوچ با بنیامین و امیرفانتوم", en: "Practicing Gol ya Pooch with TheBeniamin and AmirPhantom" }
+  - src: ./2026-gol-ya-pooch-teams.jpg
+    alt: { fa: "تیم ایزد و تیم نیلو روبه‌روی هم در تامبنیل ری‌اکشن به مسابقه", en: "Team EyZed facing Team Nilu on the reaction video thumbnail" }

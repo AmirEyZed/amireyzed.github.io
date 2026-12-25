@@ -1,0 +1,23 @@
+# @amireyzed #82309–11, #82316, #82399 (live captions and speech); #82503, #82523 (GTA VI thumbnail), #82663.
+year: 2026
+order: 11
+featured: true
+title:
+  fa: "زیرنویس زنده فارسی برای استریم"
+  en: "Live Persian subtitles"
+summary:
+  fa: "۱۳ نوامبر مراسم The Streamer Awards رو با افزونه‌ای که برای زیرنویس زنده فارسی ساخته بودم پوشش دادم. وقتی اسپید روی صحنه به اندونزیایی حرف زد، ما همون لحظه ترجمه حرف‌هاش رو روی استریم می‌خوندیم."
+  en: "On November 13 I covered The Streamer Awards with an extension I built for live Persian subtitles. When IShowSpeed gave his speech in Indonesian, we could read the Persian translation as he spoke."
+highlights:
+  fa:
+    - "۱۹ نوامبر GTA VI رو با زیرنویس فارسی روی کیک بازی کردم. از فرداش ویدیوهای بازی رو روی کانال EyZed Gaming گذاشتم."
+  en:
+    - "On November 19 I streamed GTA VI with Persian subtitles on Kick. The next day I started posting the series on EyZed Gaming."
+links:
+  - label: { fa: "ماجرای زیرنویس زنده", en: "Live subtitles on stream" }
+    url: "https://t.me/amireyzed/82316"
+  - label: { fa: "قسمت اول GTA VI", en: "GTA VI, part one" }
+    url: "https://youtu.be/vNk7Dx4iVGQ"
+images:
+  - src: ./2026-gta-vi.jpg
+    alt: { fa: "تامبنیل قسمت اول GTA VI با زیرنویس فارسی در کانال EyZed Gaming", en: "Thumbnail for the first GTA VI video with Persian subtitles on EyZed Gaming" }

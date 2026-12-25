@@ -1,0 +1,17 @@
+# Source and poster: @amireyzed #81701 (19 Oct). Rainbow Six #81821, Halloween #81998, day 37 #82722.
+year: 2026
+order: 8
+title:
+  fa: "موزاتون پاییز"
+  en: "Fall Mozathon"
+summary:
+  fa: "۱۹ اکتبر موزاتون رو با یه شب جاست‌چت روی کیک شروع کردم. این وسط با بچه‌ها برگشتیم سراغ رینبو، برای هالووین گریم کردیم و ۲ دسامبر توی استریم روز ۳۷ رسیدیم به «شاه گل»."
+  en: "I kicked off Mozathon on October 19 with a Just Chatting stream on Kick. We got back into Rainbow Six, put on Halloween makeup and watched Shah Gol on December 2 for day 37."
+links:
+  - label: { fa: "شروع موزاتون", en: "Day one" }
+    url: "https://t.me/amireyzed/81701"
+  - label: { fa: "روز ۳۷ موزاتون", en: "Day 37" }
+    url: "https://t.me/amireyzed/82722"
+images:
+  - src: ./2026-mozathon.jpg
+    alt: { fa: "پوستر اولین استریم موزاتون پاییز روی کیک", en: "Just Chatting poster for the first night of Mozathon on Kick" }

@@ -1,0 +1,18 @@
+# Sources: @amireyzed #81849, #81874, #81882, #81953 (reaction thumbnail).
+# @Thebeniamin #3095 was a preliminary multiple-choice poll, distinct from the final selection (#3101).
+year: 2026
+order: 10
+title:
+  fa: "مسابقه «یک درصد» بنیامین"
+  en: "TheBeniamin’s One Percent"
+summary:
+  fa: "۲۵ اکتبر قسمت استریمرهای «یک درصد» بنیامین منتشر شد. بعد از حذفمون، بنیامین از مخاطب‌ها پرسید دوست دارن کدوم استریمر به فینال برگرده. توی نظرسنجی اولیه، ۶۱٪ از حدود ۵۴ هزار نفر اسم منو هم انتخاب کردن."
+  en: "On October 25, TheBeniamin released the streamers’ episode of One Percent. After we got knocked out, he asked viewers who they wanted back for the final. In the preliminary poll, 61% of roughly 54,000 voters picked me as one of their choices."
+links:
+  - label: { fa: "قسمت استریمرها", en: "The streamers’ episode" }
+    url: "https://youtu.be/lWVRMG6ya9k"
+  - label: { fa: "نظرسنجی اولیه", en: "Preliminary poll" }
+    url: "https://t.me/Thebeniamin/3095"
+images:
+  - src: ./2026-one-percent.jpg
+    alt: { fa: "تامبنیل ری‌اکشنم به قسمت استریمرهای یک درصد با مبین", en: "Mobin and me on the thumbnail for my One Percent reaction" }

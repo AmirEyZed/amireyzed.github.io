@@ -1,4 +1,5 @@
 # Source: SAHNE unveiled 22 Aug 2026, private beta, not publicly released as of 23 Sep (#79966, #79979, #81181); to be released open source (#81095); SAHNE+ released 18 Sep as a separate app (#81070, #81095), free, open source under Apache-2.0, Windows installer on its GitHub releases page (github.com/AmirEyZed/sahne-plus, checked 24 Sep 2026); why he builds apps (#81106).
+# SAHNE+ timer and goal integration: @appsahne #23, shared on 20 Oct 2026 (@amireyzed #81728).
 year: 2026
 order: 4
 featured: true
@@ -15,14 +16,18 @@ highlights:
   fa:
     - "صحنه: در نسخه بتای خصوصی؛ هنوز عمومی منتشر نشده"
     - "صحنه پلاس: رایگان و اپن‌سورس برای ویندوز، با مجوز Apache-2.0؛ فایل نصب از صفحه رسمیش در GitHub"
+    - "۲۰ اکتبر صحنه پلاس رو آپدیت کردم تا با هر ساب و دونیت دلاری، تایمر و هدف دونوفا خودکار به‌روز بشن."
   en:
     - "SAHNE: in private beta, not publicly released yet"
     - "SAHNE+: free and open source for Windows under Apache-2.0; the installer is on its official GitHub page"
+    - "On October 20 I updated SAHNE+ so subscriptions and dollar donations could automatically update the DonoFa timer and goal."
 links:
   - label: { fa: "دانلود صحنه پلاس برای ویندوز از GitHub", en: "Download SAHNE+ for Windows from GitHub" }
     url: "https://github.com/AmirEyZed/sahne-plus/releases/latest"
   - label: { fa: "کانال تلگرام صحنه", en: "SAHNE on Telegram" }
     url: "https://t.me/appsahne"
+  - label: { fa: "اتصال صحنه پلاس به دونوفا", en: "Connecting SAHNE+ to DonoFa" }
+    url: "https://t.me/appsahne/23"
 images:
   - src: ./2026-sahne.jpg
     alt: { fa: "معرفی اپ صحنه", en: "Introducing the SAHNE app" }
