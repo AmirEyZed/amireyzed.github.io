@@ -13,7 +13,7 @@ export const ui = {
   fa: {
     'meta.title': 'امیر ایزد (AmirEyZed) | مسیر من، سال به سال',
     'meta.description':
-      'امیرصالح زارع، ملقب به امیر ایزد (AmirEyZed)، استریمر و یوتیوبر و بهترین استریمر سال The One Awards؛ مسیر کاری سال به سال: تیم‌های رقابتی، لایوها، پادکست‌ها و کار برای کامیونیتی، با عکس، لینک و منبع.',
+      'امیرصالح زارع، ملقب به امیر ایزد (AmirEyZed)، استریمر، یوتیوبر و برگزارکننده The One Awards. مسیرش از رینبو سیکس تا جایزه بهترین استریمر سال ۲۰۲۵ و شروع دوره دوم جوایز در ۲۰۲۶.',
     'meta.imageAlt': 'امیر ایزد پشت میز استریم',
     'a11y.skip': 'پرش به محتوا',
     'nav.home': 'خانه',
@@ -24,6 +24,7 @@ export const ui = {
     'hero.scroll': 'از اول شروع کن',
     'hero.kick': 'لایوها در کیک',
     'hero.youtube': 'ویدیوها در یوتیوب',
+    'hero.toa': 'دوره دوم The One Awards',
     'timeline.title': 'مسیر سال به سال',
     'today.title': 'امروز',
     'today.follow': 'دنبال کردن در کیک',
@@ -49,7 +50,7 @@ export const ui = {
   en: {
     'meta.title': 'Amir EyZed (AmirEyZed) | My path, year by year',
     'meta.description':
-      "Amirsaleh Zare, known as Amir EyZed (AmirEyZed), streamer, YouTuber and Streamer of the Year at The One Awards: his career year by year, competitive teams, live streams, podcasts and community work, with photos, links and sources.",
+      "Amirsaleh Zare, known as Amir EyZed (AmirEyZed), is a streamer, YouTuber and organizer of The One Awards. Follow his journey from Rainbow Six to the second edition of the awards.",
     'meta.imageAlt': 'Amir EyZed at his streaming desk',
     'a11y.skip': 'Skip to content',
     'nav.home': 'Home',
@@ -60,6 +61,7 @@ export const ui = {
     'hero.scroll': 'Start from the beginning',
     'hero.kick': 'Live on Kick',
     'hero.youtube': 'Videos on YouTube',
+    'hero.toa': 'The One Awards 2026',
     'timeline.title': 'Year by year',
     'today.title': 'Today',
     'today.follow': 'Follow on Kick',

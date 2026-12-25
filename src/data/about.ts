@@ -18,8 +18,8 @@ export const about: AboutItem[] = [
   {
     question: { fa: 'امیر ایزد کیست؟', en: 'Who is Amir EyZed?' },
     answer: {
-      fa: 'امیر ایزد (AmirEyZed) با اسم واقعی امیرصالح زارع، متولد ۳۰ اسفند ۱۳۷۵ (۲۰ مارس ۱۹۹۷)، استریمر، یوتیوبر و پادکستر ایرانی و برگزارکننده The One Awards است. مسیرش رو سال ۲۰۱۷ با رینبو سیکس رقابتی و استریم روی توییچ شروع کرد و در The One Awards برنده جایزه بهترین استریمر سال شد.',
-      en: 'Amir EyZed (AmirEyZed), born Amirsaleh Zare on March 20, 1997, is an Iranian streamer, YouTuber and podcaster, and the organizer of The One Awards. He started in 2017 with competitive Rainbow Six and streaming on Twitch, and he won Streamer of the Year at The One Awards.',
+      fa: 'امیر ایزد (AmirEyZed) با اسم واقعی امیرصالح زارع، متولد ۳۰ اسفند ۱۳۷۵ (۲۰ مارس ۱۹۹۷)، استریمر، یوتیوبر و پادکستر ایرانی و برگزارکننده The One Awards است. مسیرش رو سال ۲۰۱۷ با رینبو سیکس رقابتی و استریم روی توییچ شروع کرد و در دوره اول The One Awards برنده جایزه بهترین استریمر سال شد.',
+      en: 'Amir EyZed (AmirEyZed), born Amirsaleh Zare on March 20, 1997, is an Iranian streamer, YouTuber and podcaster, and the organizer of The One Awards. He started in 2017 with competitive Rainbow Six and streaming on Twitch, and he won Streamer of the Year at The One Awards in 2025.',
     },
   },
   {
@@ -30,6 +30,16 @@ export const about: AboutItem[] = [
     answer: {
       fa: 'در The One Awards ۲۰۲۵ برنده جایزه بهترین استریمر سال و جایزه بهترین محتواساز ری‌اکشن شد. برنده‌ها با ۷۰ درصد رای مردم و ۳۰ درصد رای داورها انتخاب شدن. خود The One Awards، مراسم جوایز یوتیوبرها و استریمرهای فارسی، رو هم امیر ایزد برگزار کرد و ویدیوی کامل مراسم در یوتیوب از یک میلیون بازدید گذشته.',
       en: 'At The One Awards 2025 he won Streamer of the Year and Best Reaction Creator. Winners were chosen 70% by public vote and 30% by the judges. He also organized The One Awards itself, the awards ceremony for Persian YouTubers and streamers, and the full ceremony video has passed one million views on YouTube.',
+    },
+  },
+  {
+    question: {
+      fa: 'امیر ایزد توی دوره دوم The One Awards هم نامزده؟',
+      en: 'Is Amir EyZed a nominee in the second edition of The One Awards?',
+    },
+    answer: {
+      fa: 'نه، امیر ایزد برگزارکننده دوره دومه. طبق قوانین این دوره، برگزارکننده، تیم اجرایی و داورها توی هیچ دسته‌ای نامزد نمی‌شن. این دوره ۳۶ دسته داره که توی ۳۳ تاش مردم نامزدها رو معرفی کردن.',
+      en: 'No. Amir EyZed organizes the second edition. Its rules exclude the organizer, production team and judges from competing in any category. The public nominated creators in 33 of the 36 categories.',
     },
   },
   {

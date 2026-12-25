@@ -70,16 +70,16 @@ export const site = {
   /** His official photo (The One Awards red carpet), at a fixed address for search engines. */
   photo: '/amir-eyzed-the-one-awards.jpg',
   intro: {
-    fa: 'امیرصالح زارع هستم، ملقب به امیر ایزد (AmirEyZed)؛ استریمر و یوتیوبر، و برنده جایزه بهترین استریمر سال در The One Awards. اینجا مسیر کاری منو سال به سال می‌بینی؛ از رینبو و مسابقات رقابتی تا استریم، یوتیوب، پادکست، The One Awards و پروژه‌هایی که برای کامیونیتی ساختم. کنار اتفاق‌های مهم عکس و لینک منبعش هست و آخر صفحه هم کل این مسیر رو تو چند عدد جمع کردم.',
-    en: 'I’m Amirsaleh Zare, known as AmirEyZed: a streamer and YouTuber, and Streamer of the Year at The One Awards. Here you’ll find my career, year by year: from Rainbow Six and competitive play to streaming, YouTube, podcasts, The One Awards and the projects I built for the community. The key moments come with photos and links to their sources, and the end of the page sums the whole path up in a few numbers.',
+    fa: 'امیرصالح زارع هستم، همون امیر ایزد (AmirEyZed). از مسابقات رینبو سیکس شروع کردم و سال ۲۰۲۵ توی اولین دوره The One Awards جایزه بهترین استریمر سال رو گرفتم. اینجا از اولین استریم‌هام تا میدنایت و برگزاری دوره دوم مراسم رو سال به سال با عکس و ویدیو می‌بینی.',
+    en: 'I’m Amirsaleh Zare, better known as AmirEyZed. I started out playing competitive Rainbow Six and won Streamer of the Year at the first edition of The One Awards in 2025. Here’s my story in photos and videos, from my first streams to hosting Midnight and organizing the second edition of the awards.',
   } satisfies Localized,
   /**
    * Closing line under "Today" at the end of the timeline.
    * Numbers: snapshot of 24 Sep 2026 (Kick 45,130 followers; YouTube 65.9K main, 55K EyZed Reacts, 11.6K EyZed Gaming).
    */
   today: {
-    fa: 'از ۵۸۰ فالوور توییچ تا امروز، چند بار مجبور شدم دوباره از صفر شروع کنم. الان خونه لایوهام کیکه؛ بقیه‌ش رو همین‌جا اضافه می‌کنم.',
-    en: 'From 580 Twitch followers to today, I’ve had to start over from scratch more than once. Kick is home for my streams now; I’ll add the rest right here.',
+    fa: 'از ۵۸۰ فالوور توییچ تا امروز، چند بار مجبور شدم دوباره از صفر شروع کنم. الان روی کیک لایو می‌رم و با تیمم داریم برای دوره دوم The One Awards آماده می‌شیم.',
+    en: 'From 580 Twitch followers to today, I’ve had to start over from scratch more than once. I stream on Kick now, and my team and I are getting ready for the second edition of The One Awards.',
   } satisfies Localized,
   /**
    * Career totals under "Today".
@@ -146,7 +146,7 @@ export const site = {
       {
         value: { fa: '۳۶٫۵', en: '36.5K' },
         unit: { fa: 'هزار', en: '' },
-        label: { fa: 'اوج بیننده هم‌زمان، The One Awards', en: 'peak concurrent viewers, The One Awards' },
+        label: { fa: 'اوج بیننده هم‌زمان، دوره اول The One Awards', en: 'peak concurrent viewers, The One Awards 2025' },
         /** The YouTube Studio screenshot sits in this milestone. */
         href: '#2025-the-one-awards',
       },

@@ -1,0 +1,32 @@
+# Sources (25 Dec 2026): https://theoneawards.com/ (initial list and schedule),
+# https://theoneawards.com/kit (36 categories, 33 open to public nominations, broadcast).
+# Official artwork: https://theoneawards.com/kit/press/toa2-kit-press-keyvisual-1-1920x1080-v1.jpg
+year: 2026
+order: 9
+featured: true
+title:
+  fa: "دوره دوم The One Awards"
+  en: "The One Awards returns"
+summary:
+  fa: "۲۰ آذر ازتون خواستیم برای دوره دوم The One Awards بهترین‌های یوتیوب و کیک فارسی رو معرفی کنین. از بین پیشنهادهای شما، ۶۶۱ نامزدی توی ۳۳ دسته به فهرست اولیه رسید و امتیاز هر نامزد رو هم کنارش منتشر کردیم."
+  en: "On December 11 we asked you to nominate your favorite Persian-language creators on YouTube and Kick for the second edition of The One Awards. We published the initial list of 661 nominations across 33 categories, along with each nominee’s first-round score."
+why:
+  fa: "دوره اول خودم دو تا جایزه گرفتم. این بار من به‌عنوان برگزارکننده، تیم اجرایی و داورها توی هیچ دسته‌ای نامزد نمی‌شیم."
+  en: "I won two awards at the first ceremony. This time, as the organizer, I’m sitting out the competition along with the production team and the judges."
+highlights:
+  fa:
+    - "اعلام فینالیست‌ها ۹ دی ۱۴۰۵، ساعت ۲۱ به وقت تهران"
+    - "رأی‌گیری نهایی از ساعت ۲۱ روز ۱۰ دی تا ساعت ۲۱ روز ۲۴ دی به وقت تهران"
+    - "مراسم حضوری در زمستان ۱۴۰۵ با پخش زنده از یوتیوب و کیک"
+  en:
+    - "Finalists announced December 30, 2026 at 9 PM Tehran time"
+    - "Voting runs from December 31, 2026 to January 14, 2027, starting and ending at 9 PM Tehran time"
+    - "An in-person ceremony planned for winter 2026–27, streaming live on YouTube and Kick"
+links:
+  - label: { fa: "نامزدها و دسته‌ها", en: "Nominees and categories" }
+    url: "https://theoneawards.com/categories"
+  - label: { fa: "سایت رسمی و رأی‌گیری", en: "Official site and voting" }
+    url: "https://theoneawards.com/"
+images:
+  - src: ./2026-toa-2.jpg
+    alt: { fa: "نشان طلایی The One Awards روی پوستر رسمی دوره دوم", en: "Official poster for the second edition of The One Awards" }

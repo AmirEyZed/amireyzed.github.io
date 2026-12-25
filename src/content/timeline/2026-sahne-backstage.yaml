@@ -1,0 +1,12 @@
+# Source: https://github.com/AmirEyZed/sahne-backstage/releases/tag/v2.8.3 (24 Oct 2026).
+year: 2026
+order: 8
+title:
+  fa: "پشت‌صحنه"
+  en: "Sahne Backstage"
+summary:
+  fa: "۲۴ اکتبر نسخه ۲.۸.۳ «پشت‌صحنه» رو منتشر کردم. این افزونه کروم رو ساختم تا موقع لایو بتونم چت، دونیت‌ها و ریواردهای کیک رو روی یه مانیتور کنار هم ببینم. با وصل کردن صحنه پلاس، ساب‌ها و گیفت‌ساب‌ها هم همون‌جا نمایش داده می‌شن."
+  en: "On October 24 I released version 2.8.3 of Sahne Backstage. I built this Chrome extension so I could keep chat, donations and Kick rewards on one monitor while streaming. Connecting SAHNE+ brings subs and gifted subs into the same view."
+links:
+  - label: { fa: "دانلود و راهنمای نصب پشت‌صحنه", en: "Download and set up Sahne Backstage" }
+    url: "https://github.com/AmirEyZed/sahne-backstage"
